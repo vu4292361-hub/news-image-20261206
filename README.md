@@ -1,6 +1,10 @@
 # Sum up 6 December's world news in one image
 
-Entry for the make.fun bounty **"Sum up 6 December's world news in one image"**
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/vu4292361-hub/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/vu4292361-hub/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+Entry for the make.fun bounty **["Sum up 6 December's world news in one image"](https://make.fun/bounty/news-image-20261206)**
 ($100 / 50 places, 1st $20; entries close 2026-12-08 00:00 UTC /
 2026-12-08 08:00 Beijing). Built 2026-12-06, fresh from scratch.
 
